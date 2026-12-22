@@ -1,4 +1,4 @@
-"""# 🏦 Bank Telemarketing Case Study Analysis
+# 🏦 Bank Telemarketing Case Study Analysis
 
 ## 📋 Project Overview
 This project analyzes customer demographic and campaign transaction data of an existing bank's telemarketing database. The primary objective of the campaign was to offer various financial products, specifically **Term Deposits**, to customers. This analysis serves to discover key insights, patterns, and customer attributes that can help management improve profits and reduce future campaign overhead.
