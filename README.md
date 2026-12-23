@@ -30,8 +30,3 @@ This project analyzes customer demographic and campaign transaction data of an e
 * **Strongest Correlates**: Age shows positive, albeit mild, correlation with account balances.
 """
 
-# Write the content to README.md
-with open('README.md', 'w') as f:
-    f.write(readme_content)
-
-print("README.md file successfully created!")
